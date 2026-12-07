@@ -2,13 +2,13 @@
 This repository is mainly used for setting up your `.solar-file` for your Solar Engine mod/script. We have two different version that is being worked on!
 
 ## Rust Version (CLI)
-**Link**: https://github.com/Team-SolarEngine/setup-solarfiles/tree/rust <br/>
+**Link**: [@rust/](./rust) <br/>
 **Maintained by**: [Daveberry Cricket Blueson](https://codedave.pages.dev/)
 
 ## Haxe Version (GUI)
-**Link**: https://github.com/Team-SolarEngine/setup-solarfiles/tree/haxe <br/>
+**Link**: [@haxe/](./haxe) <br/>
 **Maintained by**: [VideoBot](https://video-bot.netlify.app/)
 
 ---
 
-Both works fine for your needs. Whatever you pick is the same functionality.
+Both works fine for your needs. Whatever you pick is the same functionality. Maybe?
