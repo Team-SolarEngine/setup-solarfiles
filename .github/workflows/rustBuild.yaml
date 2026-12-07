@@ -52,4 +52,4 @@ jobs:
         uses: actions/upload-artifact@v4
         with:
           name: setup-solarfiles-${{ matrix.os-name }}
-          path: target/${{ matrix.target }}/release/setup-solarfiles*
+          path: rust/target/${{ matrix.target }}/release/setup-solarfiles*

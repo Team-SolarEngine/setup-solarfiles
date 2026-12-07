@@ -47,7 +47,7 @@ jobs:
               uses: actions/upload-artifact@v4
               with:
                 name: windowsBuild
-                path: build/flixel/windows/bin
+                path: haxe/build/flixel/windows/bin
 
     buildLinux:
         runs-on: ubuntu-latest
@@ -85,7 +85,7 @@ jobs:
               uses: actions/upload-artifact@v4
               with:
                 name: linuxBuild
-                path: build/flixel/linux/bin/
+                path: haxe/build/flixel/linux/bin/
 
     buildMac:
         runs-on: macos-latest
@@ -123,5 +123,5 @@ jobs:
               uses: actions/upload-artifact@v4
               with:
                 name: macBuild
-                path: build/flixel/macos/bin/
+                path: haxe/build/flixel/macos/bin/
 
