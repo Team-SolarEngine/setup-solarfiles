@@ -12,6 +12,9 @@ on:
 jobs:
     buildWindows:
         runs-on: windows-latest
+        defaults:
+          run:
+            working-directory: ./haxe
 
         steps:
             - uses: actions/checkout@v4
@@ -48,6 +51,9 @@ jobs:
 
     buildLinux:
         runs-on: ubuntu-latest
+        defaults:
+          run:
+            working-directory: ./haxe
 
         steps:
             - uses: actions/checkout@v4
@@ -83,6 +89,9 @@ jobs:
 
     buildMac:
         runs-on: macos-latest
+        defaults:
+          run:
+            working-directory: ./haxe
 
         steps:
             - uses: actions/checkout@v4

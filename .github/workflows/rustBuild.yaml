@@ -30,6 +30,10 @@ jobs:
             os-name: macOS-Arm64
             target: aarch64-apple-darwin
 
+    defaults:
+      run:
+        working-directory: ./rust
+
     steps:
       - uses: actions/checkout@v4
 
