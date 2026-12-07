@@ -7,7 +7,7 @@ This repository is mainly used for setting up your `.solar-file` for your Solar 
 
 ## Haxe Version (GUI)
 **Link**: [@haxe/](./haxe) <br/>
-**Maintained by**: [VideoBot](https://video-bot.netlify.app/)
+**Maintained by**: [VideoBot](https://videobotyt.github.io/)
 
 ---
 
